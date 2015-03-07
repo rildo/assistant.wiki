@@ -1,1 +1,1 @@
-Welcome to the assistant wiki!
+Bienvenue dans le wiki de ce formidable assistant ;) !
